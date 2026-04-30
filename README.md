@@ -1,2 +1,9 @@
-# python-cheatsheet
-python cheatsheet
+# Python Cheatsheet
+
+## Setup
+```bash
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+```
+
